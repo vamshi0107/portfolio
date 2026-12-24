@@ -73,9 +73,13 @@
     .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
     .project-card{overflow:hidden;transition:.25s}
     .project-card:hover{transform:translateY(-5px);border-color:#6682c7}
-    .project-cover{height:175px;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#344c79,#18243a 65%);position:relative;overflow:hidden}
+    .project-cover{height:240px;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#344c79,#18243a 65%);position:relative;overflow:hidden}
     .project-cover:before,.project-cover:after{content:'';position:absolute;width:190px;height:190px;border:1px solid #a9c0ff30;border-radius:32px;transform:rotate(35deg)}
     .project-cover:after{width:130px;height:130px;transform:rotate(60deg)}
+    .project-cover.has-img{background:#020617}
+    .project-cover.has-img:before,.project-cover.has-img:after{display:none}
+    .project-cover img{width:100%;height:100%;object-fit:cover;object-position:center 52%;display:block;transition:transform .35s ease}
+    .project-card:hover .project-cover img{transform:scale(1.04)}
     .cover-icon{font:700 2.5rem 'Space Grotesk';color:#dce8ff;z-index:1;border:1px solid #ffffff40;padding:18px 24px;border-radius:18px;background:#111b2caa}
     .project-body{padding:23px}
     .project-body h3{font:700 1.28rem 'Space Grotesk';margin:0 0 9px}
@@ -271,8 +275,8 @@
         <p class="section-lead">A selection of featured projects focused on computer vision, data analytics, and business intelligence.</p>
         <div class="projects-grid">
           <article class="project-card">
-            <div class="project-cover">
-              <div class="cover-icon">AUTO</div>
+            <div class="project-cover has-img">
+              <img src="assets/autolume-cover.jpg" alt="AutoLume AI license plate recognition interface preview">
             </div>
             <div class="project-body">
               <h3>Autolume — License Plate Recognition System</h3>
